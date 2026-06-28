@@ -1,0 +1,214 @@
+{
+  "personalInfo": {
+    "name": "Alaa Abd Ulraouf Awad",
+    "title": "Senior Mobile App Developer (Flutter + Spring Boot)",
+    "email": "alaa.abdulraouf.awad@gmail.com",
+    "phone": "+963 0982989976",
+    "location": "Daraa, Syria",
+    "linkedin": "https://www.linkedin.com/in/alaa-awad-34a005225/",
+    "github": "https://github.com/alaa-awad",
+    "profileUrl": "https://play.google.com/store/apps/developer?id=Al3la.Design",
+    "summary": "Senior Mobile and Backend Developer with 6+ years of experience in Flutter and 2+ years in Spring Boot and RESTful APIs, specializing in building scalable enterprise and e-commerce applications including POS, ERP, and marketplace systems."
+  },
+  "skills": {
+    "mobile": [
+      {
+        "name": "Flutter & Dart",
+        "level": 95,
+        "details": "UI/UX Design, GetX, BLoC, Provider, Widget/Integration Testing"
+      },
+      {
+        "name": "iOS & Android",
+        "level": 90,
+        "details": "Cross-platform development from a single codebase"
+      },
+      {
+        "name": "CI/CD & DevOps",
+        "level": 85,
+        "details": "Codemagic, Google Play & Microsoft Store deployment"
+      }
+    ],
+    "backend": [
+      {
+        "name": "Java & Spring Boot",
+        "level": 85,
+        "details": "Spring MVC, Spring Data, Spring Security, Spring Cloud"
+      },
+      {
+        "name": "RESTful APIs",
+        "level": 90,
+        "details": "Clean API design, OAuth2, JWT, Postman integration"
+      },
+      {
+        "name": "Databases",
+        "level": 85,
+        "details": "Oracle Relational Database, SQL, JPA, Hibernate, Drift (SQLite)"
+      }
+    ],
+    "frontend": [
+      {
+        "name": "React.js",
+        "level": 70,
+        "details": "Basic knowledge - JSX, Components, Hooks, State Management"
+      },
+      {
+        "name": "Web Basics",
+        "level": 80,
+        "details": "HTML5, CSS3, JavaScript (ES6+), Tailwind CSS"
+      }
+    ],
+    "tools": [
+      {
+        "name": "Payments Integration",
+        "level": 90,
+        "details": "Stripe, PayPal, In-App Purchases"
+      },
+      {
+        "name": "Version Control",
+        "level": 90,
+        "details": "Git, GitHub, collaboration workflows"
+      },
+      {
+        "name": "Local Storage",
+        "level": 85,
+        "details": "Offline capabilities, SQL database management"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "role": "Senior Flutter Developer",
+      "company": "IZO Future Vision",
+      "location": "Dubai, UAE",
+      "period": "06/2023 – 12/2025",
+      "details": [
+        "Built a custom POS and accounting system for companies and restaurants, developed from scratch to deployment, including a Windows desktop application and four Flutter-based mobile applications.",
+        "Designed and developed APIs using Java and Spring Boot to integrate the Windows application with the mobile applications.",
+        "Responsible for publishing applications on Google Play and Microsoft Store, with experience in the Apple Store publishing and review process.",
+        "Integrated thermal printers and modems with the Windows application and designed custom invoice printing templates."
+      ]
+    },
+    {
+      "role": "Mobile App Developer",
+      "company": "WiseDevs",
+      "location": "Iraq – Erbil",
+      "period": "05/2020 – 02/2023",
+      "details": [
+        "Developed and maintained a portfolio of diverse mobile applications (Android/iOS) using a single Flutter codebase, including a live weather app, a real-time currency tracking app, and a full-featured e-commerce store.",
+        "Leveraged Firebase (Firestore) for real-time data management in the e-commerce application (e.g., shopping cart, user profiles) and utilized local storage solutions to provide offline capabilities and a faster user experience.",
+        "Developed and maintained RESTful APIs for various client projects, focusing on clean API design and efficient data handling using JPA and SQL."
+      ]
+    },
+    {
+      "role": "Technical Faculty Member",
+      "company": "Al-Rasheed International University",
+      "location": "Damascus – syria",
+      "period": "03/2019 – 10/2019",
+      "details": [
+        "Designed and delivered specialized practical lectures in C++, C#, and Java programming languages for engineering students.",
+        "Taught advanced courses in Computer Networks and Windows Server Administration, with a strong focus on hands-on practice and real-world scenarios.",
+        "Developed and updated curricula and educational materials, including presentations, practical exercises, and instructional guides, in line with the latest technologies and market requirements.",
+        "Supervised laboratory sessions and ensured the proper preparation and configuration of all hardware and software required for practical lessons."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "POS & Accounting System",
+      "description": "A comprehensive Point of Sale (POS) and accounting system built for restaurants and retail businesses. The project includes a robust Windows desktop application and 4 mobile apps, featuring real-time inventory management, sales reports, purchasing, and voucher systems. The system integrates directly with hardware components like printers and modems.",
+      "technologies": [
+        "Flutter",
+        "Spring Boot",
+        "REST APIs",
+        "SQL",
+        "GetX"
+      ],
+      "image": "pos_system.png",
+      "links": {
+        "microsoft": "https://apps.microsoft.com/search/publisher?name=ALHAMWI+GENERAL+TRADING+LLC&hl=en-US&gl=AE",
+        "playstore": "https://play.google.com/store/apps/developer?id=ALHAMWI+GENERAL+TRADING+L.L.C"
+      }
+    },
+    {
+      "title": "TalkTag – Photo & Voice Memory App",
+      "description": "An innovative social/lifestyle application that allows users to capture or upload photos and attach voice comments in a seamless, simple interface. This helps users create rich, emotional memories that can be shared and preserved. It operates with Drift (SQLite) for high-performance offline local storage.",
+      "technologies": [
+        "Flutter",
+        "Drift (SQLite)",
+        "GetX"
+      ],
+      "image": "talktag_app.png",
+      "links": {
+        "playstore": "https://play.google.com/store/apps/details?id=com.al3la.design.talk_tag"
+      }
+    },
+    {
+      "title": "MyBills",
+      "description": "A user-friendly mobile application designed to manage personal expenses, track bills, and schedule payment alerts. The app features simple and organized tables, dynamic spending charts, and local data persistence, giving users full control over their financial budgets.",
+      "technologies": [
+        "Flutter",
+        "MySQL",
+        "Provider"
+      ],
+      "image": "mybills_app.png",
+      "links": {
+        "playstore": "https://play.google.com/store/apps/details?id=com.al3la.design.my_bills"
+      }
+    },
+    {
+      "title": "Lira",
+      "description": "A focused utility application designed to facilitate conversions between old and new currencies, particularly tuned to solve real-life retail and cashier scenarios. It provides rapid calculations, local exchange rate caching, and is powered by BLoC state management.",
+      "technologies": [
+        "Flutter",
+        "BLoC"
+      ],
+      "image": "lira_app.png",
+      "links": {
+        "playstore": "https://play.google.com/store/apps/details?id=com.al3la.lira.app"
+      }
+    },
+    {
+      "title": "Al Kahal Transport",
+      "description": "A modern responsive business website for a UAE transport company offering VIP transportation, airport transfers, delivery services, and pet transport. The platform showcases company services with a clean user interface, multilingual support, and mobile-first design.",
+      "technologies": [
+        "React",
+        "Vite",
+        "CSS3",
+        "Responsive Design"
+      ],
+      "image": "alkahal.png",
+      "links": {
+        "website": "https://alkahal.vercel.app/"
+      }
+    },
+    {
+      "title": "Lumière Digital Menu",
+      "description": "A modern digital restaurant menu that enables customers to browse food categories, view dishes with images and prices, and enjoy a seamless mobile-friendly ordering experience. Designed with a clean interface focused on speed, usability, and responsive layouts.",
+      "technologies": [
+        "React",
+        "Vite",
+        "CSS3",
+        "Responsive Design"
+      ],
+      "image": "Lumière.png",
+      "links": {
+        "website": "https://lumiere-menu.vercel.app/"
+      }
+    }
+  ],
+  "education": {
+    "degree": "Bachelors of Computer Science",
+    "institution": "Al Rasheed International Private University for Science & Technology",
+    "period": "2014 - 2019"
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "Native speaker"
+    },
+    {
+      "name": "English",
+      "level": "Fluent"
+    }
+  ]
+}
